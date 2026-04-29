@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nails By Riah</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #dff2ff;
+    color: #333;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #cbe9ff;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0;
+    font-family: cursive;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* Decorative emojis */
+.decor {
+    font-size: 25px;
+}
+
+/* Price Section */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Price list */
+.price-list {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.price-list div {
+    width: 48%;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    margin: 8px 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #cbe9ff;
+    margin-top: 30px;
+    font-size: 14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="decor">💙🎀💙</div>
+    <h1>Nails By Riah</h1>
+    <p>Pretty Nails, Pretty You 💅✨</p>
+    <div class="decor">💙🎀💙</div>
+</header>
+
+<div class="container">
+    <h2>Price List 💕</h2>
+
+    <div class="price-list">
+        <div>
+            <h3>Nails</h3>
+            <div class="item"><span>Short</span><span>$25</span></div>
+            <div class="item"><span>Medium</span><span>$50</span></div>
+            <div class="item"><span>Long</span><span>$75</span></div>
+            <div class="item"><span>XL</span><span>$85</span></div>
+            <div class="item"><span>XXL</span><span>$100</span></div>
+        </div>
+
+        <div>
+            <h3>Toes</h3>
+            <div class="item"><span>Polygel</span><span>$25</span></div>
+            <div class="item"><span>Polish</span><span>$10</span></div>
+        </div>
+    </div>
+
+    <p style="text-align:center;">💖 DM to book your appointment 💖</p>
+</div>
+
+<footer>
+    <p>© 2026 Nails By Riah 🎀</p>
+</footer>
+
+</body>
+</html>
